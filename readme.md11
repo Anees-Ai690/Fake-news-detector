@@ -1,0 +1,24 @@
+Welcome to the Fake News Detector project — a beginner-friendly yet powerful Python and Machine Learning application.
+This project is designed to automatically detect whether a news article is real or fake using simple text-based learning techniques.
+
+It was built to help learners understand how data is processed, how models are trained, and how explainable AI works.
+The idea is simple: take a piece of text, clean it, turn it into numbers using TF-IDF, and then let a Logistic Regression model predict whether it’s fake or real.
+
+The project also includes LIME, a model explainability library that highlights which words most influenced the model’s prediction.
+A small Flask web application is included so you can paste any article text and instantly see a prediction along with an explanation of why the model made that choice.
+
+Main features include:
+
+Detecting fake and real news using machine learning.
+
+Easy to understand and modify code structure.
+
+Simple web interface for real-time testing.
+
+Integration of explainability for transparency.
+
+Deployment readiness with Docker and GitHub Actions.
+
+
+The project uses Python with libraries like scikit-learn, pandas, lime, flask, and joblib.
+It follows a clean folder structure to separate data, source code, and app files.
